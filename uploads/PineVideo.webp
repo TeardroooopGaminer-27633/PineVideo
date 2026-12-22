@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 104" width="380" height="104">
+  
+  <g transform="translate(16, 8)">
+    
+    <rect x="30" y="72" width="10" height="16" rx="2" fill="#4A2E1B" />
+
+    
+    <g fill="#6E472B" stroke="#6E472B" stroke-width="5" stroke-linejoin="round">
+      <polygon points="35,6 16,33 54,33" />
+      <polygon points="35,26 12,55 58,55" />
+      <polygon points="35,46 8,74 62,74" />
+    </g>
+
+    
+    <polygon points="29,48 46,59 29,70" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+  </g>
+
+  
+  <text x="102" y="67" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="44" letter-spacing="-1">
+    <tspan fill="#6E472B">Pine</tspan><tspan fill="#222222">Video</tspan>
+  </text>
+</svg>
